@@ -1,0 +1,2 @@
+dataset,ENTREZID,official_symbol,annotation_package,annotation_version,n_control,n_DCM,mean_control,mean_DCM,logFC_DCM_vs_control,P_value,BH_adjusted_P_value,DEG,direction
+GSE42955,4879,NPPB,hugene10sttranscriptcluster.db,8.8.0,5,12,6.810638,8.648418333333334,1.8377803333333327,0.023458285393835702,0.3547523406142555,FALSE,higher_in_DCM

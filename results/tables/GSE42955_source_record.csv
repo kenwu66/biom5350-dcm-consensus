@@ -1,0 +1,2 @@
+accession,platform,source_url,local_file,file_bytes,local_file_mtime_utc,md5,sha256,matrix_feature_rows,matrix_sample_columns,geo_sample_records,matrix_roster_matches_manifest,dcm_n,ischemic_n,control_n,comparison_included_n
+GSE42955,GPL6244,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE42nnn/GSE42955/matrix/GSE42955_series_matrix.txt.gz,/home/user/biom5350/biom5350-dcm-consensus/data/raw/GSE42955_series_matrix.txt.gz,3308360,2026-11-29 18:24:26 UTC,d212da3456f79363b86d627a5c9052d3,394cfddd32569efbdf0e4858ddb32ff93716032fe75ce8de067de86ac07bd043,33297,29,29,TRUE,12,12,5,17

@@ -1,0 +1,35 @@
+geo_field,n_non_missing,n_missing,n_unique_non_missing,example_values
+!Sample_title,29,0,29,Ischemic cardiomyopathy_G1 | Dilated cardiomyopathy_G2 | Ischemic cardiomyopathy_G5 | Dilated cardiomyopathy_G6
+!Sample_geo_accession,29,0,29,GSM1053914 | GSM1053915 | GSM1053916 | GSM1053917
+!Sample_status,29,0,1,Public on Oct 17 2013
+!Sample_submission_date,29,0,1,Dec 17 2012
+!Sample_last_update_date,29,0,1,Oct 17 2013
+!Sample_type,29,0,1,RNA
+!Sample_channel_count,29,0,1,1
+!Sample_source_name_ch1,29,0,3,Ischemic cardiomyopathy | Dilated cardiomyopathy | Normal heart
+!Sample_organism_ch1,29,0,1,Homo sapiens
+!Sample_characteristics_ch1 [1],29,0,1,gender: male
+!Sample_characteristics_ch1 [2],29,0,1,tissue: heart
+!Sample_characteristics_ch1 [3],29,0,1,tissue: Transmural sample taken from near the apex of the left ventricle
+!Sample_treatment_protocol_ch1,29,0,1,Transmural samples were taken from near the apex of the left ventricle and stored 4C for a maximum of 6 h from the time of coronary circulation loss. Samples were stored at -80C until the RNA extraction was performed.
+!Sample_molecule_ch1,29,0,1,total RNA
+!Sample_extract_protocol_ch1,29,0,1,RNA was extracted using a RNeasy fibrous Tissue Mini kit from Qiagen according to the manufacturer´s intructions.
+!Sample_label_ch1,29,0,1,biotin
+!Sample_label_protocol_ch1,29,0,1,Biotinilated cRNA were prepared according to the standard Affymetrix protocol from Ambion WT Expression Sense Target Protocol kit.
+!Sample_taxid_ch1,29,0,1,9606
+!Sample_hyb_protocol,29,0,1,GeneChips were hybridized using the Gene Chip Scanner 7G System platform.
+!Sample_scan_protocol,29,0,1,GeneChips were scanned using the Gene Chip Scanner 7G System platform. GeneChip Comand Console software was used for initial image processing. Affymetrix Expression ConsoleTM software provided quality control and probe set summarization to attain gene-level signal data.
+!Sample_description [1],29,0,3,Gene expression data from ischemic heart tissue | Gene expression data from dilated heart tissue | Gene expression data from normal heart tissue
+!Sample_description [2],29,0,29,G_1 | G_2 | G_5 | G_6
+!Sample_data_processing [1],29,0,1,"The data were analyzed with Partek Software, version 6,3 Copyright 2008, using Affymetrix default analysis settings."
+!Sample_data_processing [2],29,0,1,"Normalization and summarization of the data (background correction, normalization, log 2, and probe summarization with the RMA algorithm)"
+!Sample_platform_id,29,0,1,GPL6244
+!Sample_contact_name,29,0,1,"Maria Micaela,,Molina Navarro"
+!Sample_contact_institute,29,0,1,Health Research Institute of the Hospital La Fe
+!Sample_contact_address,29,0,1,"Avenida Campanar, 21"
+!Sample_contact_city,29,0,1,Valencia
+!Sample_contact_zip/postal_code,29,0,1,46009
+!Sample_contact_country,29,0,1,Spain
+!Sample_supplementary_file [1],29,0,29,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1053nnn/GSM1053914/suppl/GSM1053914_G_1.CEL.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1053nnn/GSM1053915/suppl/GSM1053915_G_2.CEL.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1053nnn/GSM1053916/suppl/GSM1053916_G_5.CEL.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1053nnn/GSM1053917/suppl/GSM1053917_G_6.CEL.gz
+!Sample_supplementary_file [2],29,0,29,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1053nnn/GSM1053914/suppl/GSM1053914_G_1.rma-gene-default.chp.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1053nnn/GSM1053915/suppl/GSM1053915_G_2.rma-gene-default.chp.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1053nnn/GSM1053916/suppl/GSM1053916_G_5.rma-gene-default.chp.gz | ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1053nnn/GSM1053917/suppl/GSM1053917_G_6.rma-gene-default.chp.gz
+!Sample_data_row_count,29,0,1,33297
