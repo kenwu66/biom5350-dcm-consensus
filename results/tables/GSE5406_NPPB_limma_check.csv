@@ -1,0 +1,2 @@
+ENTREZID,official_symbol,n_non_failing,n_idiopathic_DCM,mean_non_failing,mean_idiopathic_DCM,logFC_DCM_vs_non_failing,P_value,BH_adjusted_P_value,DEG,direction
+4879,NPPB,16,86,10.1193775348125,10.058953658116279,-0.060423876696221894,0.8979018093579914,0.9614404848805308,FALSE,lower_in_DCM

@@ -51,11 +51,11 @@ After the user asks to proceed beyond planning, use GEO processed expression mat
 
 ### 5. Quality control
 
-Produce QC figures for each dataset using the processed matrix. Include sample expression distribution boxplots and density plots, PCA or an equivalent sample-level ordination, and a sample correlation heatmap. Label plots with verified group and sample accession. QC should include the available samples so the full series can be inspected; differential expression still uses only the approved comparison groups.
+Produce QC figures for each dataset using the processed matrix. Include sample expression distribution boxplots and density plots, PCA or an equivalent sample-level ordination, and a sample correlation heatmap. Label plots with verified group and sample accession. For the revised GSE5406 Stage 2 requested on 2026-11-28, generate these QC figures and the outlier review table using only the 86 verified idiopathic DCM and 16 non-failing samples. Retain all 210 GEO samples in the manifest, with the 108 ischemic samples marked excluded. Use the supplied RMA values unchanged; do not normalize or transform them further. The same 102-sample cohort is the approved GSE5406 comparison cohort for Stage 3.
 
 Flag unusual samples for review. Do not exclude samples on QC grounds without discussing the evidence and obtaining user agreement.
 
-**Verification:** Check that the plotted sample count equals the relevant input matrix count, labels are joined by accession, plots have no missing group labels, and all expected QC files are written and readable.
+**Verification:** Check that the plotted sample count equals the Stage 2 eligible cohort (102 for GSE5406), labels are joined by accession, plots have no missing group labels, and all expected QC files are written and readable. Do not exclude any additional samples flagged by QC without discussing the evidence and obtaining user agreement.
 
 ### 6. Probe annotation and gene identifiers
 

@@ -1,0 +1,34 @@
+geo_field,n_non_missing,n_missing,n_unique_non_missing,example_values
+!Sample_title,210,0,210,"human failing LV myocardium, Ischemic97 | human failing LV myocardium, Ischemic96 | human failing LV myocardium, Ischemic95 | human failing LV myocardium, Ischemic94"
+!Sample_geo_accession,210,0,210,GSM123518 | GSM123519 | GSM123520 | GSM123521
+!Sample_status,210,0,1,Public on Sep 05 2006
+!Sample_submission_date,210,0,1,Jul 28 2006
+!Sample_last_update_date,210,0,1,Sep 05 2006
+!Sample_type,210,0,1,RNA
+!Sample_channel_count,210,0,1,1
+!Sample_source_name_ch1,210,0,2,explanted heart tissue at time of cardiac transplantation | unused donor heart with normal LV function
+!Sample_organism_ch1,210,0,1,Homo sapiens
+!Sample_characteristics_ch1,210,0,3,systolic heart failure due to ischemic cardiomyopathy | systolic heart failure due to idiopathic dilated cardiomyopathy | normally functioning myocardium from unused donor heart
+!Sample_treatment_protocol_ch1,210,0,1,explanted myocardium snap frozen in liquid nitrogen
+!Sample_growth_protocol_ch1,210,0,1,none
+!Sample_molecule_ch1,210,0,1,total RNA
+!Sample_extract_protocol_ch1,210,0,1,Trizol extraction of total RNA was performed according to the manufacturer's instructions.
+!Sample_label_ch1,210,0,1,biotin
+!Sample_label_protocol_ch1,210,0,1,Biotinylated cRNA were prepared according to the standard Affymetrix protocol
+!Sample_taxid_ch1,210,0,1,9606
+!Sample_hyb_protocol,210,0,1,Following fragmentation cRNA were hybridized with HU133A arrays according to Affymetrix protocol.
+!Sample_scan_protocol,210,0,1,GeneChips were scanned using the Hewlett-Packard GeneArray Scanner G2500A.
+!Sample_description,210,0,3,Gene expression data from advanced human heart failure due to ischemic cardiomyopathy | Gene expression data from advanced human heart failure due to idiopathic dilated cardiomyopathy | Gene expression data from nonfailing unused donor heart
+!Sample_data_processing,210,0,1,Data were normalized using Robust Multi-Array Analysis (RMA). www.bioconductor.org
+!Sample_platform_id,210,0,1,GPL96
+!Sample_contact_name,210,0,1,"Thomas,,Cappola"
+!Sample_contact_email,210,0,1,thomas.cappola@uphs.upenn.edu
+!Sample_contact_department,210,0,1,Penn Cardiovascular Institute
+!Sample_contact_institute,210,0,1,Univeristy of Pennsylvania School of Medicine
+!Sample_contact_address,210,0,1,"6 Penn Tower, 3400 Spruce Street"
+!Sample_contact_city,210,0,1,Philadelphia
+!Sample_contact_state,210,0,1,PA
+!Sample_contact_zip/postal_code,210,0,1,19104
+!Sample_contact_country,210,0,1,USA
+!Sample_supplementary_file,210,0,1,NONE
+!Sample_data_row_count,210,0,1,22283
