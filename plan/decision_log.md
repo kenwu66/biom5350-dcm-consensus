@@ -61,3 +61,10 @@
 - **Outputs:** `scripts/gse42955_stage3.R`; complete all-gene results `results/tables/GSE42955_differential_expression_complete.csv`; volcano plot `results/figures/GSE42955_volcano.png`; NPPB check `results/tables/GSE42955_NPPB_limma_check.csv`; mapping records and exclusions, gene-level expression and annotation, mapping audit, and differential-expression audit under `results/tables/`.
 - **Verification and boundary:** The complete results table has 18,865 unique Entrez rows; all p-values are finite and within [0,1], and an independent recalculation exactly matches all DEG flags. The volcano figure is a valid 2400 by 1800 PNG and labels NPPB. The notebook Stage 3 cell completed without errors. The raw series-matrix checksum remains `394cfddd32569efbdf0e4858ddb32ff93716032fe75ce8de067de86ac07bd043`. This work covers GSE42955 only; no GSE5406 files or results were modified, and no consensus analysis was run.
 - **Runtime versions:** R 4.5.2; limma 3.66.0; `hugene10sttranscriptcluster.db` 8.8.0; `org.Hs.eg.db` 3.22.0; tidyverse 2.0.0; ggplot2 4.0.3; ggrepel 0.9.8.
+
+
+## Cross-study consensus (2026-11-29)
+
+Applied the approved rule: adjusted p-value < 0.05 and absolute log2 fold change >= 1 in both studies, with concordant direction. Nine Entrez-matched genes were adjusted-p significant in both studies; seven changed in the same direction (7/9 = 77.8%). No genes met both DEG thresholds in both studies, so the same-direction fraction for that set is undefined (0/0). The consensus DEG count is zero; thresholds were retained. The original study result tables were read only.
+
+The notebook produced `results/tables/consensus_differential_expression.csv` and `results/figures/consensus_log2FC_comparison.png`. Runtime: R 4.5.2, tidyverse 2.0.0, ggplot2 4.0.3, ggrepel 0.9.8.
